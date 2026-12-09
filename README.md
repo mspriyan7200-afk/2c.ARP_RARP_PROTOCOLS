@@ -43,7 +43,8 @@ while True:
     print("MAC Address",s.recv(1024).decode())
 ```
 ## OUPUT - ARP
-<img width="1067" height="237" alt="image" src="https://github.com/user-attachments/assets/02c1a537-1cca-4b2b-9032-db1f51a84135" />
+<img width="1484" height="392" alt="{66073603-90A8-45F3-8F32-8BE2EA4876C7}" src="https://github.com/user-attachments/assets/bc34991e-3580-4ca4-9d5b-ec7fdae0f1b0" />
+
 
 ## PROGRAM - RARP
 ### client.py
@@ -72,7 +73,8 @@ while True:
     print("Logical Address", s.recv(1024).decode())
 ```
 ## OUPUT -RARP
-<img width="1083" height="254" alt="image" src="https://github.com/user-attachments/assets/7f814727-df4c-4889-9cbb-a65c98bd207b" />
+<img width="1478" height="334" alt="{5235B45D-1BA9-464F-9273-05BB16F6244C}" src="https://github.com/user-attachments/assets/fd2f8865-76aa-42ac-a2db-95e287955224" />
+
 
 ## RESULT
 Thus, the python program for simulating ARP protocols using TCP was successfully 
